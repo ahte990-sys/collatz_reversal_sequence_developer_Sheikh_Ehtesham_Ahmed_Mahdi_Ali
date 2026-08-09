@@ -1,0 +1,2 @@
+# collatz_reversal_sequence_developer_Sheikh_Ehtesham_Ahmed_Mahdi_Ali
+ # Test print("Collatz(10):", collatz(10)) print("Reverse of 10:", #COLLATZ REVERSE def collatz_reverse(n, max_steps=10):     sequence = [n]     for _ in range(max_steps):         if n % 2 == 0:         n = n * 2    else:  if (n-1) % 3 == 0:  n = (n-1) // 3             else:                 break         sequence.append(n)     return sequence[::-1]
